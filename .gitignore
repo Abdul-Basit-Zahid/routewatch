@@ -1,0 +1,72 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Widget Preview related
+.widget_preview/
+
+# The booking server's data
+/server/bookings.db
+
+# Private keys for the online services
+/online.json
+
+# Too big for GitHub, and the APK holds the AI key
+*.apk
+*.aab
+
+# Office lock files
+~$*
+
+# Kept on this computer only: test payment links, private study notes and old versions
+/polar.sandbox.json
+/screenshots/
+/slides/
+/video/
+release_deliverables/RouteWatch rubric guide.*
+docs/RouteWatch explained.*
+release_deliverables/RouteWatch presentation*.pptx
+release_deliverables/RouteWatch pitch.pptx
+release_deliverables/RouteWatch demo video - fast.mp4

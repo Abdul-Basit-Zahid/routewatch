@@ -1,0 +1,9 @@
+# What the booking server needs on a hosting service, which has Dart but not Flutter. Used by the Dockerfile.
+name: routewatch
+publish_to: 'none'
+environment:
+  sdk: ^3.13.3
+dependencies:
+  latlong2: ^0.10.1
+  crypto: ^3.0.8
+  sqlite3: ^3.5.2

@@ -1,0 +1,4 @@
+*
+!lib/data.dart
+!server/*.dart
+!server/pubspec.hosted.yaml
